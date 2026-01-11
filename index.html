@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>cards</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        html,body{
+            height: 100%;
+            width: 100%;
+        }
+        #main{
+            height: 100%;
+            width: 100%;
+            background-color: lightblue;
+            padding: 20px;
+            overflow: auto;
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            
+        }
+        .card{
+            height: 300px;
+            width: 250px;
+            background-color: white;
+            border-radius: 10px;
+            box-shadow: 10px 10px 20px rgba(0, 0, 0, 0.22);
+            display: flex;
+            align-items: center;
+            overflow: auto;
+            justify-content: space-evenly;
+            flex-direction: column;
+            padding: 20px;
+
+
+        }
+        .p{
+            height: 100px;
+            width: 100px;
+            object-fit: cover;
+            background-size: cover;
+            border-radius: 50%;
+        }
+        .hh2{
+            font-weight: 500;
+            font-size: 21px;
+            font-style: italic;
+            text-transform: capitalize;
+        }
+        .b1{
+            border-radius: 20px;
+            padding: 10px 30px;
+            background-color: rgb(52, 204, 255);
+            border: none;
+            color: white;
+            font-weight: 600;
+            cursor: pointer;
+        }
+        .pp{
+            font-size: 14px;
+            color: #888;
+            font-weight: 600;
+            text-align: center;
+        }
+        .b1:hover{
+            box-sizing: border-box;
+            background-color: transparent;
+            color: rgb(52, 204, 255);
+            /* cursor: pointer; */
+            border: 3px solid rgb(52, 204, 255);
+            transition: 0.1s;
+        }
+            
+    </style>
+</head>
+<body>
+    <div id="main">
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/CLfimFPPtS5ZU323a1QVL5b9QoQ8m6xQ5vqFo3Fhza4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waG90/b3NraW5nLm5ldC93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNC8w/NC9hdHRpdHVkZS1h/bmltZS1ib3ktZHBf/MTIud2VicA" alt="img not found">
+        <h2 class="hh2" >cool boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/LfGMJ9wv-dtI2hJsOgUHDpUMomI6iES7_-ZThriap-s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5jcmFpeW9uLmNv/bS8yMDI1LTA5LTMw/L05QdDZ0dUxGUjFD/cVJrLWxYOTg5dGcu/d2VicA" alt="img not found">
+        <h2 class="hh2" >sweet boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/ujCXg930hsneEKtgGK4mMDNmJfwg_VV6D9Im_MWoyYY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waWNz/LmNyYWl5b24uY29t/LzIwMjMtMTEtMTUv/QmNMMlgtWnZUOVNo/QTNRNVJRUGp6Zy53/ZWJw" alt="img not found">
+        <h2 class="hh2" >smart boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/dBCqNuPeCnP2OCAfEBivihAwywo6_TqG4VwLl4ywsSo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waWNz/LmNyYWl5b24uY29t/LzIwMjMtMTEtMTUv/R1pwLXRjTVNUcU9K/LTI3MEN3SENJQS53/ZWJw" alt="img not found">
+        <h2 class="hh2" >unsmart boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/CLfimFPPtS5ZU323a1QVL5b9QoQ8m6xQ5vqFo3Fhza4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waG90/b3NraW5nLm5ldC93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNC8w/NC9hdHRpdHVkZS1h/bmltZS1ib3ktZHBf/MTIud2VicA" alt="img not found">
+        <h2 class="hh2" >cool boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/LfGMJ9wv-dtI2hJsOgUHDpUMomI6iES7_-ZThriap-s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5jcmFpeW9uLmNv/bS8yMDI1LTA5LTMw/L05QdDZ0dUxGUjFD/cVJrLWxYOTg5dGcu/d2VicA" alt="img not found">
+        <h2 class="hh2" >sweet boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/ujCXg930hsneEKtgGK4mMDNmJfwg_VV6D9Im_MWoyYY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waWNz/LmNyYWl5b24uY29t/LzIwMjMtMTEtMTUv/QmNMMlgtWnZUOVNo/QTNRNVJRUGp6Zy53/ZWJw" alt="img not found">
+        <h2 class="hh2" >smart boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/dBCqNuPeCnP2OCAfEBivihAwywo6_TqG4VwLl4ywsSo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waWNz/LmNyYWl5b24uY29t/LzIwMjMtMTEtMTUv/R1pwLXRjTVNUcU9K/LTI3MEN3SENJQS53/ZWJw" alt="img not found">
+        <h2 class="hh2" >unsmart boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/CLfimFPPtS5ZU323a1QVL5b9QoQ8m6xQ5vqFo3Fhza4/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waG90/b3NraW5nLm5ldC93/cC1jb250ZW50L3Vw/bG9hZHMvMjAyNC8w/NC9hdHRpdHVkZS1h/bmltZS1ib3ktZHBf/MTIud2VicA" alt="img not found">
+        <h2 class="hh2" >cool boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/LfGMJ9wv-dtI2hJsOgUHDpUMomI6iES7_-ZThriap-s/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9tZWRp/YS5jcmFpeW9uLmNv/bS8yMDI1LTA5LTMw/L05QdDZ0dUxGUjFD/cVJrLWxYOTg5dGcu/d2VicA" alt="img not found">
+        <h2 class="hh2" >sweet boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/ujCXg930hsneEKtgGK4mMDNmJfwg_VV6D9Im_MWoyYY/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waWNz/LmNyYWl5b24uY29t/LzIwMjMtMTEtMTUv/QmNMMlgtWnZUOVNo/QTNRNVJRUGp6Zy53/ZWJw" alt="img not found">
+        <h2 class="hh2" >smart boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+        <div class="card"><img class="p" src="https://imgs.search.brave.com/dBCqNuPeCnP2OCAfEBivihAwywo6_TqG4VwLl4ywsSo/rs:fit:500:0:1:0/g:ce/aHR0cHM6Ly9waWNz/LmNyYWl5b24uY29t/LzIwMjMtMTEtMTUv/R1pwLXRjTVNUcU9K/LTI3MEN3SENJQS53/ZWJw" alt="img not found">
+        <h2 class="hh2" >unsmart boy</h2>
+        <button class="b1" type="button">follow</button>
+        <p class="pp">Lorem ipsum dolor sit amet, consectetur adipisicing elit.</p>
+        </div>
+
+    
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
